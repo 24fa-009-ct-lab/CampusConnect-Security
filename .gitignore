@@ -1,0 +1,5 @@
+node_modules/
+campusconnect.db
+large-test.jpg
+private-uploads/*
+!private-uploads/.gitkeep
